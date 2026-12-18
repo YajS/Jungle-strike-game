@@ -1,6 +1,9 @@
 # Jungle Strike
 **Jungle Strike** is a 2D browser game made with HTML. Play it on a PC using a web browser—no special gaming hardware required.
 
+## ▶️ Play Now
+**[Click here to play Jungle Strike in your browser](https://yajs.github.io/Jungle-strike-game/Jungle_strike.html)**
+
 ## About the Game
 Inspired by the classic 2D action games I loved playing as a kid, especially *Contra*, Jungle Strike is a small project made for fun and entertainment. The game currently has one stage. If it gets a positive response, I may add more stages in the future.
 
