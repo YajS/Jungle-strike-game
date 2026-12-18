@@ -1,7 +1,7 @@
 # Jungle Strike
 **Jungle Strike** is a 2D browser game made with HTML. Play it on a PC using a web browser—no special gaming hardware required.
 
-Play offline
+### Play offline:
 1. Click the green **Code** button on this page → **Download ZIP**.
 2. Unzip the folder.
 3. Double-click **`Jungle_strike.html`**. It opens in your browser and runs right away.
